@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "ONLINE POTOFOLIO",
+			"path": "../ONLINE POTOFOLIO"
+		},
+		{
+			"name": "source",
+			"path": "../source/source"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ONLINE POTOFOLIO"
+	}
+}
